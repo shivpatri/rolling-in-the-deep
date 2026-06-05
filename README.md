@@ -1,6 +1,6 @@
-# Rolling in the Deep - Jane Street Mock Interview
+# "Rolling in the Deep" - A Jane Street Mock Interview Dice Problem
 
-This repository contains an approach to solve the "Rolling in the Deep" mock interview problem posed by Jane Street. The problem was featured in [this mock interview video](https://youtu.be/NT_I1MjckaU).
+This repository contains an approach to solve a classic dice probability problem posed by Jane Street, which I've nicknamed "Rolling in the Deep". The problem was featured in [this mock interview video](https://youtu.be/NT_I1MjckaU).
 
 ## Problem Summary
 The game is played over $N$ turns with a $20$-sided die. At each turn, you have the current face value of the die. You can choose to:
